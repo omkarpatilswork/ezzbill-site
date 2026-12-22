@@ -24,7 +24,7 @@
 
 ## 01 · What it's for
 
-This is the public face of **[EZZ BILL](https://github.com/omkarpatilswork/ez-bill1)**, the digital layer for bills. One page has three jobs: explain the product to people who'd use it, show restaurants what NFC table-tap does for them, and give investors and incubators the case for backing it.
+This is the public face of **[EZZ BILL](https://ezbill.live)**, the digital layer for bills. One page has three jobs: explain the product to people who'd use it, show restaurants what NFC table-tap does for them, and give investors and incubators the case for backing it.
 
 > **UPI solved payments. We solve what happens after.**
 
@@ -37,7 +37,7 @@ This is the public face of **[EZZ BILL](https://github.com/omkarpatilswork/ez-bi
 | Section | What it says |
 |---|---|
 | **Problem** | Every payment leaves a bill behind and almost nobody keeps it, so reimbursements go unclaimed, warranties can't be proven and spending has no context |
-| **Product** | *AirDrop for bills.* Tap the table and the bill is on your phone. No data entry, and you get Money Leaks, a subscription finder, item-level splits and a warranty vault |
+| **Product** | *One home for every bill.* Bills arrive from Gmail, a photo or a table-tap, then start working: you get Money Leaks, a subscription finder, item-level splits and a warranty vault |
 | **How it works** | A step-by-step walkthrough of the NFC tap-to-bill flow, from the guest's side and the staff's side |
 | **One account, every screen** | *At the counter. In the pocket.* The web app in a browser frame (staff console, dashboard, Money Leaks, insights) next to a 40-second phone scroll |
 | **Business model** | *Merchants pay. Their customers join for free.* Merchant SaaS at ₹499–999 per location per month, consumer premium at ₹49–99 per month |
@@ -48,25 +48,27 @@ This is the public face of **[EZZ BILL](https://github.com/omkarpatilswork/ez-bi
 
 <table>
 <tr>
-<td width="50%"><img src="docs/screenshots/top.webp" alt="Hero: UPI solved payments. We solve what happens after."/><br/><sub><b>Hero.</b> The one-line pitch, an email sign-up and a phone showing a real bill.</sub></td>
-<td width="50%"><img src="docs/screenshots/problem.webp" alt="Problem section with a receipt listing what a lost bill costs"/><br/><sub><b>Problem.</b> What a lost bill costs, laid out as a receipt.</sub></td>
+<td width="50%"><img src="docs/screenshots/top.webp" alt="Hero: UPI solved payments. We solve what happens after."/><br/><sub><b>Hero.</b> The one-line pitch, an email sign-up and a phone where the bill lands.</sub></td>
+<td width="50%"><img src="docs/screenshots/problem.webp" alt="Every payment leaves a bill behind. Almost nobody keeps it."/><br/><sub><b>Problem.</b> What a lost bill costs, laid out as a receipt.</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/screenshots/product.webp" alt="Product section: AirDrop for bills"/><br/><sub><b>Product.</b> "AirDrop for bills": where spending lives today, and how it arrives on its own.</sub></td>
-<td width="50%"><img src="docs/screenshots/how.webp" alt="How it works: tap the table, the bill is yours, with staff and guest screens"/><br/><sub><b>How it works.</b> The table-tap flow with real staff and guest screens.</sub></td>
+<td width="50%"><img src="docs/screenshots/product.webp" alt="One home for every bill. Then the bill starts working."/><br/><sub><b>Product.</b> One home for every bill, then the bill starts working.</sub></td>
+<td width="50%"><img src="docs/screenshots/how.webp" alt="Tap the table. The bill is yours. Three steps with real screens"/><br/><sub><b>How it works.</b> Table-tap in three steps, with the real staff and guest screens.</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/screenshots/model.webp" alt="Business model: merchants pay, their customers join for free"/><br/><sub><b>Business model.</b> The merchant flywheel and both revenue streams.</sub></td>
-<td width="50%"><img src="docs/screenshots/built.webp" alt="Proof: not a mock-up, a working product, with desktop and phone screens"/><br/><sub><b>Proof.</b> Every screen on the page is the real, running app.</sub></td>
+<td width="50%"><img src="docs/screenshots/built.webp" alt="At the counter. In the pocket. Desktop and phone screens"/><br/><sub><b>One account, every screen.</b> Staff at the counter, guests on their phone.</sub></td>
+<td width="50%"><img src="docs/screenshots/model.webp" alt="Merchants pay. Their customers join for free."/><br/><sub><b>Business model.</b> The merchant flywheel and both revenue streams.</sub></td>
 </tr>
 </table>
+
+<img src="docs/screenshots/proof.webp" alt="Not a mock-up. A working product, with its live modules" width="100%"/>
+
+<div align="center"><sub><b>Proof.</b> The modules that are built and running today.</sub></div>
 
 <div align="center">
 <img src="docs/preview-mobile.jpg" alt="ezzbill.com on a phone" width="30%"/>
 <br/><sub>The same page on a phone.</sub>
 </div>
-
-> Screenshots above are from v8. v9 returns to the v7 look (see below); refreshed screenshots to follow.
 
 ## 04 · Under the hood
 
@@ -84,7 +86,7 @@ This is the public face of **[EZZ BILL](https://github.com/omkarpatilswork/ez-bi
 |  |  |
 |---|---|
 | **Status** | Live at [ezzbill.com](https://ezzbill.com). |
-| **Product** | The app it describes is live at [ezbill.live](https://ezbill.live) ([repo](https://github.com/omkarpatilswork/ez-bill1)). NFC table-tap is a pilot. |
+| **Product** | The app it describes is live at [ezbill.live](https://ezbill.live) ([first version's code](https://github.com/omkarpatilswork/ez-bill1), rebuilt since). NFC table-tap is a pilot. |
 | **Fundraising** | Raising pre-seed. The investor section links from the top of the page. |
 
 ## Adding a demo video
